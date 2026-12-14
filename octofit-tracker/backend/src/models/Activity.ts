@@ -38,7 +38,6 @@ const activitySchema = new Schema({
   occurredAt: {
     type: Date,
     required: true,
-    default: Date.now,
     validate: {
       validator: (value: Date) => value instanceof Date && !Number.isNaN(value.getTime()),
       message: 'Invalid activity date',
